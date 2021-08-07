@@ -1,3 +1,3 @@
 Welcome to the smart-inventory-management-system wiki!
 
-This WiKi will contain the implementation details and guidelines.
+This Wiki will contain the implementation details and guidelines.
